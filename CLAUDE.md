@@ -1,7 +1,7 @@
 # Website — PixelBlue LLC 公司官网
 
 > 先读总文件夹的 `../CLAUDE.md`（工作规则），再读本文件。**进度和待办看 Google Sheets「PixelBlue 排期表」**（链接在 `../CLAUDE.md` 第 3 节）。
-> 最后更新：2026-11-18（Portus 阶段二上线，首页和 Products 页的介绍更新；Uponvo 产品页上线；TandemDock 1.5.3 开放 Pro 购买：官网放出购买按钮和价格）
+> 最后更新：2026-12-14（Prec 页更新到 2.1：首屏版本号，Release notes 补了 2.0.1 和 2.1）
 
 ---
 

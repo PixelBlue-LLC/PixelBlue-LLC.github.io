@@ -1,7 +1,7 @@
 # Website — PixelBlue LLC 公司官网
 
 > 先读总文件夹的 `../CLAUDE.md`（工作规则），再读本文件。**进度和待办看 Google Sheets「PixelBlue 排期表」**（链接在 `../CLAUDE.md` 第 3 节）。
-> 最后更新：2026-12-23（Portus 新布局：博客、首页介绍、legal 隐私说明）
+> 最后更新：2026-12-30（TandemDock 价格到期自动切换、About 页补 Uponvo 和 Portus、首页搜索简介）
 
 ---
 
@@ -62,7 +62,7 @@ Website/
   - **下载感谢页**（2026-11-16，`products/tandemdock-download.html`，noindex）：所有 “Download” 按钮（首页、Products 页、TandemDock 页、发布博客）都先进这页，页面 0.8 秒后自动跳到最新版 dmg 开始下载，并写三步安装（含辅助功能权限怎么开）和问卷链接（Google 表单「TandemDock feedback」，留邮箱送 Pro 授权）。以后 dmg 地址变了要改这页的 `#dl-link`。
   - 以后每发一个 TandemDock 版本：首屏下方的版本号和 Release notes 最上面加一条（内容同 TandemDock 仓库 `docs/releases/<版本>.html`）；`tandemdock/appcast.xml` 由 `publish.sh` 改，不要手改。
   - **隐私政策和条款**（2026-10-23）：`products/tandemdock-privacy.html`、`products/tandemdock-terms.html`，TandemDock 页正文 “Stays on your Mac” 和 `legal.html` 链到这里，App 的 About 页也链到这里。条款里的数字是用户定的：一人最多 3 台 Mac、14 天无理由退款、加州法律。App 联网行为变了（如接入 Sparkle）要一起改隐私政策。
-  - 价格：Pro 原价 $9.99，首发价 $4.99 到 2026-12-31（用户 2026-11-05 定，Polar 的 “Launch price” 折扣同一天结束）。**2027-01-01 要改页面**：两个 “Buy Pro” 按钮改成 $9.99，删掉 Pro 节里 “Launch price … (regularly $9.99)” 那句（页面里有 `LAUNCH PRICE:` 注释），博客 Update 段落里的价格也改掉。
+  - 价格：Pro 原价 $9.99，首发价 $4.99 到 2026-12-31（用户 2026-11-05 定，Polar 的 “Launch price” 折扣同一天结束）。2026-12-30 起页面**自动切换**：HTML 里写的是 $9.99，页面底部的脚本在 2027-01-01 0 点（太平洋时间）之前显示 $4.99 和首发价那句，过了就不再显示（见 `LAUNCH PRICE:` 注释）。之后可以删掉这段脚本和 `.launch-note`。博客里的首发价写明了截止日期，当历史记录保留。
   - 图标 `assets/products/tandemdock/icon.svg` 和 App 图标是同一张图（2026-10-22 定稿方案 F4，原稿在 TandemDock 仓库 `Support/AppIcon.svg`）。App 图标改了，这里要一起换。
 - **加新产品**：`products/` 下新建详情页（参考 `prec.html` 的结构，同样用公司配色），在 `products/index.html` 加一行，首页“What we're building”也加一行。
 - 产品状态（首页“What we're building”和 Products 页的“In the works”）要和实际一致：

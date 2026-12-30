@@ -24,8 +24,8 @@
       <p class="lead">With more than one display, macOS shows the Dock on just one of them. TandemDock adds a Dock to each of the others that works in tandem with the real one: same apps, same settings, always one click away.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/products/tandemdock-download.html">Download for Mac</a>
-        <!-- LAUNCH PRICE: $4.99 until 2026-12-31; on 2027-01-01 change the two "Buy Pro" buttons to $9.99 and drop the launch-price sentence below -->
-        <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_A9i0Djy2ftbDeS2ZlsxPb9a4a7rHm62hSiYaR0V6K7d">Buy Pro · $4.99</a>
+        <!-- LAUNCH PRICE: $9.99 is the regular price. The script at the end of the page shows $4.99 and the launch-price sentence until 2027-01-01 00:00 Pacific. After that, the script and the .launch-note span can be deleted. -->
+        <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_A9i0Djy2ftbDeS2ZlsxPb9a4a7rHm62hSiYaR0V6K7d">Buy Pro · <span class="pro-price">$9.99</span></a>
       </div>
       <p class="prec-meta"><span class="status soon">Available</span> Version 1.5.3 · For Mac · macOS 14 or later · Free, with an optional one-time Pro upgrade</p>
     </div>
@@ -80,8 +80,8 @@
     <div class="prec-notes">
       <div><h3>TandemDock</h3><p>Free. Everything above, on as many displays as you have.</p></div>
       <div><h3>TandemDock Pro</h3><p>A one-time purchase, no subscription. Hover an app to see its windows and jump to any of them, and give each display only the apps that have windows there.</p></div>
-      <p class="prec-fine">Every new install includes a 14-day Pro trial. No card needed. Pro is a one-time purchase for up to three of your Macs, with free updates and a 14-day refund. Launch price $4.99 until December 31 (regularly $9.99).</p>
-      <div class="actions"><a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_A9i0Djy2ftbDeS2ZlsxPb9a4a7rHm62hSiYaR0V6K7d">Buy Pro · $4.99</a></div>
+      <p class="prec-fine">Every new install includes a 14-day Pro trial. No card needed. Pro is a one-time purchase for up to three of your Macs, with free updates and a 14-day refund.<span class="launch-note" hidden> Launch price $4.99 until December 31 (regularly $9.99).</span></p>
+      <div class="actions"><a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_A9i0Djy2ftbDeS2ZlsxPb9a4a7rHm62hSiYaR0V6K7d">Buy Pro · <span class="pro-price">$9.99</span></a></div>
     </div>
   </div>
 </section>
@@ -156,6 +156,13 @@
   });
   reset();
 })();
+</script>
+<script>
+/* Launch price, until 2027-01-01 00:00 Pacific (see LAUNCH PRICE above) */
+if(Date.now()<Date.UTC(2027,0,1,8)){
+  document.querySelectorAll('.pro-price').forEach(function(p){ p.textContent='$4.99'; });
+  document.querySelector('.launch-note').hidden=false;
+}
 </script>
 </main>
 <footer class="site-footer">
